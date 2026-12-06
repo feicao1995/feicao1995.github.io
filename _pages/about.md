@@ -33,7 +33,7 @@ Publications
 + The iterative persuasion-polarization opinion dynamics and its mean-field analysis; SIAM Journal on Applied Mathematics, 85(4):1596--1620, 2025; Fei Cao, Stephanie Reed.
 + Quantitative convergence guarantees for the mean-field dispersion process; Discrete and Continuous Dynamical Systems, 47:487--518, 2026; Fei Cao, Jincheng Yang.
 + Mean-field analysis of a random asset exchange model with probabilistic cheaters; SIAM Journal on Applied Mathematics, 86(3):945--960, 2026; Fei Cao.
-+ From Gini index as a Lyapunov functional to convergence in Wasserstein distance; Statistics & Probability Letters, 242(111001), 2027; Fei Cao.
++ From Gini index as a Lyapunov functional to convergence in Wasserstein distance; Statistics & Probability Letters, 242(111001), 2026; Fei Cao.
 
 Submitted papers
 ======
@@ -44,6 +44,8 @@ Submitted papers
 + Analysis for the large-time behavior of the "Bando-follow-the-leader" car-following model; Submitted, 2026; Fei Cao, Xiaoqian Gong, Alexander Keimer.
 + Relocation without preference: A destination-agnostic Schelling-type metapopulation model; Submitted, 2026; Fei Cao, Roberto Cortez.
 + The incremental voter model: mean-field analysis and convergence to equilibrium; Submitted, 2026; Fei Cao, Xiaoqian Gong.
++ Many-particle limit of a second-order nonlocal car-following model; Submitted, 2026; Fei Cao, Xiaoqian Gong, Michael Herty, Jeffrey Sheng.
++ A second-order density-based nonlocal car-following model: well-posedness, stability, and local limit; Submitted, 2026; Fei Cao, Freddy Herrera Cueva, Xiaoqian Gong.
 
 Teaching
 ======
